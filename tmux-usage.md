@@ -6,7 +6,7 @@ Prefix combo                                  | `ctrl + space`
 list every bound key and tmux command it runs | `tmux list-keys`
 list every tmux command and arguments         | `tmux list-commands`
 list every session, window, pane, its pid     | `tmux info`
-reload tmux config                            | `tmux source-file ~/.tmux.conf`
+reload tmux config                            | `tmux source-file ~/.tmux.conf` or `prefix + r`
 
 ## Session Management
 
