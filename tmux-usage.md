@@ -1,3 +1,5 @@
+Note that many of the below commands are specific to overrides in this `dotfiles` repository.
+
 ## Basics
 
 Action                                        | Command
