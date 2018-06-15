@@ -37,4 +37,16 @@ split-window (vertical)      | `prefix + |`
 split-window -h (horizontal) | `prefix + -`
 swap-pane -[UDLR]            | `prefix + { or }`
 select-pane -[UDLR]          | `prefix + [HJKL]
+equally resize horizontal    | `prefix + =`
+equal resize vertical        | `prefix + \`
+resize-pane -D 5             | `prefix + J`
+resize-pane -U 5             | `prefix + K`
+resize-pane -L 5             | `prefix + H`
+resize-pane -R 5             | `prefix + L`
+kill-pane                    | `prefix + x`
 
+## Text Managment
+
+Action              | Commands
+--------------------|-----------
+copy text from tmux | Hold `alt` and drag mouse over text to copy
